@@ -1,0 +1,15 @@
+name: Update YouTube Stats
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * 1'
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Run update script
+        run: echo "YouTube stats update scheduled"
